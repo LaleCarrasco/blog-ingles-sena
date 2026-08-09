@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learning, Growing and Building My Future — María Alejandra's Blog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,500&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F1E7;
+    --paper-2:#EFE8D8;
+    --ink:#22314A;
+    --ink-soft:#4C5A70;
+    --rust:#B14A3B;
+    --brass:#A9832C;
+    --line:#DBD0B6;
+    --muted:#8A8368;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    line-height:1.7;
+  }
+  a{color:var(--rust);}
+
+  /* ---------- COVER ---------- */
+  .cover{
+    position:relative;
+    padding:5rem 1.5rem 4rem;
+    text-align:center;
+    border-bottom:2px solid var(--ink);
+    overflow:hidden;
+  }
+  .cover::before{
+    content:"";
+    position:absolute; inset:14px;
+    border:1px dashed var(--brass);
+    pointer-events:none;
+  }
+  .eyebrow{
+    font-family:'Space Mono', monospace;
+    font-size:.75rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--rust);
+  }
+  h1.title{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:clamp(2.2rem, 6vw, 3.6rem);
+    margin:.6rem 0 .8rem;
+  }
+  .subtitle{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-size:1.15rem;
+    color:var(--ink-soft);
+    max-width:36rem;
+    margin:0 auto 2.2rem;
+  }
+  .byline{
+    font-family:'Space Mono', monospace;
+    font-size:.8rem;
+    color:var(--muted);
+  }
+
+  /* ---------- STAMP NAV ---------- */
+  .stamp-rail{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:1.1rem;
+    padding:2rem 1.5rem;
+    max-width:960px;
+    margin:0 auto;
+  }
+  .stamp{
+    all:unset;
+    cursor:pointer;
+    width:88px; height:88px;
+    border-radius:50%;
+    border:2px dashed var(--brass);
+    display:flex; flex-direction:column;
+    align-items:center; justify-content:center;
+    text-align:center;
+    font-family:'Space Mono', monospace;
+    font-size:.62rem;
+    letter-spacing:.03em;
+    color:var(--ink);
+    background:var(--paper-2);
+    transform:rotate(-3deg);
+    transition:transform .15s ease, background .15s ease;
+  }
+  .stamp:nth-child(2n){ transform:rotate(2.5deg); }
+  .stamp:nth-child(3n){ transform:rotate(-1.5deg); }
+  .stamp:hover, .stamp:focus-visible{
+    transform:rotate(0deg) scale(1.06);
+    background:#fff;
+    outline:2px solid var(--rust);
+    outline-offset:2px;
+  }
+  .stamp i{ font-size:1.1rem; margin-bottom:2px; color:var(--rust); }
+
+  /* ---------- ENTRIES ---------- */
+  main{
+    max-width:720px;
+    margin:0 auto;
+    padding:1rem 1.5rem 5rem;
+  }
+  article.entry{
+    padding:3rem 0;
+    border-bottom:1px dashed var(--line);
+    scroll-margin-top:2rem;
+  }
+  article.entry:last-child{ border-bottom:none; }
+
+  .entry-head{
+    display:flex;
+    align-items:flex-start;
+    gap:1.1rem;
+    margin-bottom:1.2rem;
+  }
+  .postmark{
+    flex:0 0 auto;
+    width:64px; height:64px;
+    border-radius:50%;
+    border:2px solid var(--rust);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--rust);
+    font-size:1.4rem;
+    transform:rotate(-6deg);
+  }
+  .entry-meta{ font-family:'Space Mono', monospace; font-size:.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:.08em; margin-bottom:.3rem;}
+  h2.entry-title{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:1.7rem;
+    margin:0;
+  }
+  .entry p{ margin:0 0 1rem; font-size:1rem; }
+  .entry p:last-child{ margin-bottom:0; }
+  .kicker{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    color:var(--ink-soft);
+    font-size:1.05rem;
+    margin-bottom:1.2rem !important;
+  }
+
+  footer{
+    text-align:center;
+    padding:2.5rem 1.5rem 4rem;
+    font-family:'Space Mono', monospace;
+    font-size:.75rem;
+    color:var(--muted);
+  }
+
+  @media (max-width:480px){
+    .stamp{ width:76px; height:76px; }
+    .entry-head{ gap:.8rem; }
+    .postmark{ width:54px; height:54px; font-size:1.1rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <p class="eyebrow">My English learning journey</p>
+  <h1 class="title">Learning, Growing and Building My Future</h1>
+  <p class="subtitle">Seven reflections about family, interests, professional growth, technology, critical thinking, and the world around me.</p>
+  <p class="byline">by María Alejandra Carrasco Porras · GA4-240202501-AA1-EV03</p>
+</header>
+
+<nav class="stamp-rail" aria-label="Jump to entry">
+  <a class="stamp" href="#family"><i>&#9825;</i>Family</a>
+  <a class="stamp" href="#hobbies"><i>&#9834;</i>Hobbies</a>
+  <a class="stamp" href="#work"><i>&#9881;</i>Work</a>
+  <a class="stamp" href="#travel"><i>&#9992;</i>Travel</a>
+  <a class="stamp" href="#news"><i>&#128240;</i>Current&nbsp;events</a>
+  <a class="stamp" href="#critical"><i>&#128269;</i>Critical&nbsp;thinking</a>
+  <a class="stamp" href="#crime"><i>&#9878;</i>Crime&nbsp;&amp;&nbsp;punishment</a>
+</nav>
+
+<main>
+<article class="entry" id="family">
+    <div class="entry-head">
+      <div class="postmark">&#9825;</div>
+      <div>
+        <p class="entry-meta">Entry 01 · Family</p>
+        <h2 class="entry-title">The people who shaped me</h2>
+      </div>
+    </div>
+    <p class="kicker">My family has taught me resilience, responsibility, and the importance of supporting the people I love.</p>
+    <p>My family is one of the most important parts of my life. I have learned many values from them, especially perseverance, solidarity, and responsibility. We have experienced joyful moments, but we have also faced difficult situations that have made us stronger and more united.</p>
+    <p>I am a person who cares deeply about the people around me. I often try to help my relatives and friends when they have a problem, whether they need emotional support, help writing a document, or guidance during an important decision. Supporting others makes me feel useful and reminds me that success is more meaningful when it can also benefit the people we love.</p>
+    <p>Learning English has given me a new way to express these experiences. It allows me to describe my emotions, memories, and relationships from another perspective. Every new word helps me communicate a little more clearly and understand how language can connect people from different backgrounds.</p>
+  </article>
+<article class="entry" id="hobbies">
+    <div class="entry-head">
+      <div class="postmark">&#9834;</div>
+      <div>
+        <p class="entry-meta">Entry 02 · Interests and hobbies</p>
+        <h2 class="entry-title">Curiosity as a way of life</h2>
+      </div>
+    </div>
+    <p class="kicker">My interests may be different from one another, but they all have something in common: they help me learn and grow.</p>
+    <p>I enjoy learning about technology, languages, personal care, business ideas, and current events. I am especially interested in English because it can improve my professional opportunities and help me access information from around the world. I would also like to study Chinese in the future because I find its culture and writing system fascinating.</p>
+    <p>Technology is another important interest in my life. I like learning how digital tools work and how they can solve real problems. Through my studies, I have worked with Excel, Power BI, MySQL, Python, and software design tools. I also enjoy creating ideas for digital projects and learning how technology can support businesses and organizations.</p>
+    <p>In my free time, I also enjoy watching football, discovering beauty and skincare products, and thinking about creative entrepreneurship ideas. These activities help me relax, but they also encourage me to research, compare information, and make thoughtful decisions.</p>
+  </article>
+<article class="entry" id="work">
+    <div class="entry-head">
+      <div class="postmark">&#9881;</div>
+      <div>
+        <p class="entry-meta">Entry 03 · Work and education</p>
+        <h2 class="entry-title">Building my professional path</h2>
+      </div>
+    </div>
+    <p class="kicker">My career has been shaped by economics, administration, technology, and the desire to continue learning.</p>
+    <p>I am an economist, and I have professional experience in administrative, accounting, and financial processes. During my work experience, I performed tasks such as organizing information, supporting payment processes, reviewing documents, preparing reports, managing administrative activities, and communicating with different people inside an organization.</p>
+    <p>I am also completing a specialization in Strategic Marketing Management and studying Software Analysis and Development at SENA. At first, economics and software development may seem like very different fields, but I believe they complement each other. Economics helps me analyze problems and understand organizations, while technology gives me tools to create practical solutions.</p>
+    <p>English is essential in this professional journey. Many software interfaces, programming concepts, manuals, articles, and job opportunities use English. My goal is to use the language confidently in emails, interviews, presentations, technical documentation, and international work environments.</p>
+  </article>
+<article class="entry" id="travel">
+    <div class="entry-head">
+      <div class="postmark">&#9992;</div>
+      <div>
+        <p class="entry-meta">Entry 04 · Dreams and travel</p>
+        <h2 class="entry-title">The places I hope to discover</h2>
+      </div>
+    </div>
+    <p class="kicker">Travel is not only about changing places; it is also about discovering new cultures, ideas, and versions of ourselves.</p>
+    <p>I would like to travel to different countries and learn more about their cultures, history, food, and ways of life. Traveling can be a powerful learning experience because it requires independence, communication, and the ability to adapt to unfamiliar situations.</p>
+    <p>English would be one of my most useful tools during these experiences. It could help me ask for directions, understand transportation information, communicate at hotels and airports, and meet people from different parts of the world. Speaking another language can make a traveler feel more confident and connected.</p>
+    <p>I also see travel as part of my professional future. I would like to work in an organization with international opportunities, participate in multicultural projects, and continue expanding my knowledge. For me, learning English is not only an academic requirement; it is a bridge toward experiences that I still hope to live.</p>
+  </article>
+<article class="entry" id="news">
+    <div class="entry-head">
+      <div class="postmark">&#128240;</div>
+      <div>
+        <p class="entry-meta">Entry 05 · Current events</p>
+        <h2 class="entry-title">Artificial intelligence and the future of work</h2>
+      </div>
+    </div>
+    <p class="kicker">Technology is changing the way we study and work, but human judgment remains essential.</p>
+    <p>Artificial intelligence has become part of many everyday activities. It is used in education, customer service, data analysis, content creation, software development, and recruitment processes. This transformation creates opportunities, but it also raises questions about employment, ethics, privacy, and the responsible use of information.</p>
+    <p>In my own learning process, digital tools help me organize ideas, practice English, understand technical concepts, and improve written documents. However, I believe these tools should support human learning rather than replace it. A person still needs to analyze, verify, correct, and take responsibility for the final result.</p>
+    <p>The future of work will probably require people who can combine technical skills with critical thinking, creativity, communication, and adaptability. For that reason, I want to continue improving my knowledge of economics, marketing, software development, data analysis, and English.</p>
+  </article>
+<article class="entry" id="critical">
+    <div class="entry-head">
+      <div class="postmark">&#128269;</div>
+      <div>
+        <p class="entry-meta">Entry 06 · Required topic</p>
+        <h2 class="entry-title">Critical thinking and media literacy</h2>
+      </div>
+    </div>
+    <p class="kicker">In a world full of information, knowing how to evaluate a message is as important as knowing how to read it.</p>
+    <p>Critical thinking is the ability to analyze information carefully before accepting it as true. Media literacy is the ability to understand how information is created, presented, and shared through television, websites, social networks, videos, and other communication channels.</p>
+    <p>These skills are especially important because false or incomplete information can spread quickly. A dramatic headline, an edited image, or a short video may influence people before they have time to verify the facts. Political polarization and emotionally charged publications can also create conflict between people who have different opinions.</p>
+    <p>Before trusting or sharing information, I try to identify the source, check the publication date, compare the story with other reliable sources, and distinguish facts from opinions. I also ask who created the message, what evidence is presented, and what reaction the content is trying to produce.</p>
+    <p>Critical thinking does not mean rejecting everything. It means making informed decisions and being willing to change an opinion when better evidence appears. Media literacy helps us become more responsible students, professionals, citizens, and users of technology.</p>
+  </article>
+<article class="entry" id="crime">
+    <div class="entry-head">
+      <div class="postmark">&#9878;</div>
+      <div>
+        <p class="entry-meta">Entry 07 · Required topic</p>
+        <h2 class="entry-title">Crime and punishment</h2>
+      </div>
+    </div>
+    <p class="kicker">Justice should protect society, recognize victims, and reduce the possibility that crime will happen again.</p>
+    <p>Crime affects individuals, families, communities, and institutions. When a person commits a crime, society expects a fair consequence. Punishment can show that harmful actions are unacceptable, protect the public, and provide a sense of justice for victims.</p>
+    <p>However, punishment alone may not solve the causes of crime. Poverty, inequality, lack of education, unemployment, family violence, substance abuse, and limited opportunities can increase social risk. These factors do not justify criminal behavior, but they help explain why prevention must be part of any effective justice system.</p>
+    <p>Rehabilitation is also important because many people who commit crimes will eventually return to society. Education, psychological support, job training, and programs that encourage responsibility can reduce the probability of reoffending. At the same time, serious crimes require strong legal responses and careful protection for victims.</p>
+    <p>In my opinion, a balanced justice system should combine proportional punishment, prevention, rehabilitation, and respect for human rights. The goal should not only be to ask how society can punish crime, but also how it can prevent future harm and create safer communities.</p>
+  </article>
+
+</main>
+
+<footer>
+  Learning, Growing and Building My Future · María Alejandra Carrasco Porras · GA4-240202501-AA1-EV03
+</footer>
+
+</body>
+</html>
